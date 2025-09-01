@@ -1,0 +1,103 @@
+/* === BACKGROUND PLACEHOLDER === */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('background.jpg') no-repeat center center fixed;
+    /* 🔁 Add your background image here */
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* === CONTAINER === */
+
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+
+/* === HEADER === */
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #333;
+}
+
+
+/* === INPUT SECTION === */
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+
+/* === BUTTONS === */
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #5f72e5, #6b3ea8);
+}
+
+.location-btn {
+    background: linear-gradient(135deg, #00c9a7, #92fe9d);
+    color: #222;
+}
+
+
+/* === WEATHER DISPLAY === */
+
+#weatherDisplay {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+#weatherDisplay h2 {
+    margin-bottom: 10px;
+}
+
+#weatherDisplay p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 16px;
+}
